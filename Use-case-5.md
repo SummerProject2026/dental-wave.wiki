@@ -41,6 +41,8 @@ ___
  - If the selected request was deleted or modified by another user, the system displays an error message.
  - The system refreshes the request list.
 
+___
+
 ### Permissions
 
  - HR

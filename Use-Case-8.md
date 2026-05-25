@@ -18,7 +18,7 @@
  6. The manager views the notification.
  7. The manager updates the schedule/calendar as needed.
 
-__
+___
 
 ### Permissions
 

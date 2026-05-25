@@ -12,25 +12,19 @@ ___
  2. The system displays a list of submitted time-off requests.
 
     Each request on page shows:
-
     Employee name
     Request status
     Date submitted
-
  3. HR selects a request to review.
  4. The system displays the full request details.
-
     Each full request shows:
-
     Employee name
     Requested date or date range
     Reason/comment
     Request status
     Date submitted
-
  5. HR reviews the request information.
  6. HR may:
-
     Approve the request [Approve Request]
     Reject the request [Reject Request]
     Leave the request pending

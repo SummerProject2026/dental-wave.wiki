@@ -33,14 +33,22 @@ ___
     - First name
     - Last name
     - Phone number
-    - Position/role
     - Email
-    - Temporary password(OR FINAL PASSWORD????)
-    - Account status
+    - Temporary password
+    - Position/role
+    - Assigned office(s)
+    - Responsibilities
+    - Hire date
+    - Available time-off balance
+    - Employment status
+    - Account enabled/disabled status
  4. HR submits the form.
  5. The system validates the information.
- 6. The system saves the new employee.
- 7. The system displays the updated employee list.
+ 6. The system creates the employee profile.
+ 7. The system creates the linked user account.
+ 8. The system assigns the selected role(s).
+ 9. The system saves the employee and user information.
+ 10. The system displays the updated employee list.
 
 #### [Edit Employee]
 

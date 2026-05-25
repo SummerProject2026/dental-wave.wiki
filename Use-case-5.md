@@ -1,5 +1,7 @@
 ## Use Case 5: HR Reviews Time-Off Requests
 
+___
+
 ### Preconditions
  - The user is logged in as HR.
  - The user has selected the Time-Off Requests page from the navigation menu.

@@ -1,4 +1,4 @@
-## Use Case 5: HR Reviews Time-Off Requests
+## HR Reviews Time-Off Requests
 
 ___
 

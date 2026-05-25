@@ -1,11 +1,13 @@
-### Use Case 6: HR Approves/Rejects Time-Off Requests
+## Use Case 6: HR Approves/Rejects Time-Off Requests
 
-#### Preconditions
+___
+
+### Preconditions
  - The user is logged in as HR.
  - The user is viewing a submitted time-off request.
  - The selected request is currently pending.
 
-#### Main Flow
+### Main Flow
  1. HR selects a pending time-off request.
  2. The system displays the full request details.
  3. HR reviews the request information.
@@ -19,14 +21,14 @@
 
 ___
 
-#### Alternative Flows
+### Alternative Flows
 
-[System Error]
+#### [System Error]
 
  - If the system cannot save the decision, an error message is displayed.
  - The request status remains unchanged.
 
 ___
 
-#### Permissions
+### Permissions
  - HR

@@ -75,6 +75,39 @@ ___
 
 ___
 
+### Alternative Flows
+
+#### [Missing Required Information]
+
+ - If HR submits the form without required information, the system displays an error message.
+ - The system asks HR to complete the missing fields.
+
+#### [Invalid Email Format]
+
+ - If HR enters an invalid email address, the system displays an error message.
+ - The employee is not saved until the email is corrected.
+
+#### [Duplicate Email]
+
+ - If the email is already connected to another user account, the system displays an error message.
+ - The system asks HR to enter a different email.
+
+#### [Invalid Time-Off Balance]
+
+ - If HR enters a negative time-off balance, the system displays an error message.
+ - The system asks HR to enter a valid amount.
+
+#### [No Office Selected]
+
+ - If HR does not assign an office, the system displays an error message.
+ - The system asks HR to select at least one office.
+
+#### [Deactivate Cancelled]
+
+ - If HR cancels the deactivation confirmation, the employee remains active.
+
+___
+
 ### Permissions
 
 - HR

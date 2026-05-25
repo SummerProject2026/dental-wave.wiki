@@ -10,10 +10,10 @@ ___
 ### Main Flow
  1. HR navigates to the Time-Off Requests page.
  2. The system displays a list of submitted time-off requests.
-    > Each request on page shows:
-        Employee name
-        Request status
-        Date submitted
+        Each request on page shows:
+            Employee name
+            Request status
+            Date submitted
  3. HR selects a request to review.
  4. The system displays the full request details.
     Each full request shows:

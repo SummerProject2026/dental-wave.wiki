@@ -2,13 +2,13 @@
 
 ### Preconditions
  - The user is logged in as HR.
- - The user has selected the Time-Off Requests option from the navigation menu.
+ - The user has selected the Time-Off Requests page from the navigation menu.
  - At least one employee has submitted a time-off request.
 
 ### Main Flow
  1. HR navigates to the Time-Off Requests page.
  2. The system displays a list of submitted time-off requests.
-    Each request shows:
+    Each request on page shows:
     Employee name
     Request status
     Date submitted

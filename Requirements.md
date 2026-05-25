@@ -18,14 +18,14 @@ Role | Description
 Assistant | Dental assistant employees who view schedules and submit requests
 HR | Human Resources personnel who review, approve, or reject time-off requests
 Manager | Scheduling manager responsible for creating, editing, and publishing monthly schedules
-Admin | System administrator with full access
+Admin | System administrator with full access (Assistant Scheduler team aka us)
 
 # Functional Requirements
 ## Authentication
  Feature | Actor | Description
  -- | -- | --
 User Login | All roles | The system shall provide a secure login screen requiring username and password authentication.
-Role-Based Access | All roles | The system shall enforce role-based access control distinguishing Assistant, HR, and manager permissions.
+Role-Based Access | All roles | The system shall enforce role-based access control distinguishing Assistant, HR, and Manager permissions.
 
 ## Schedule Management
 Feature | Actor | Description
@@ -35,14 +35,14 @@ Create Monthly Schedule | Manager | The scheduling manager shall be able to draf
 Edit Draft Calendar | Manager | The scheduling manager shall be able to edit a draft calendar before publishing.
 Publish Calendar | Manager | The scheduling manager shall be able to publish the finalized monthly schedule, making it visible to all staff.
 Print Monthly Schedule | Manager | The system shall support printing the monthly schedule in a formatted, print-ready layout.
-Automatic Schedule Update | System | Upon HR approval of a time-off request or emergency, the affected schedule shall be automatically updated to reflect the change.
+Automatic Schedule Update | System | Upon HR approval of a time-off request, the affected schedule shall be automatically updated to reflect the change.
 
 ## Time-Off & Emergency Requests
 Feature | Actor | Description
 -- | -- | --
 Submit Time-Off Request | Assistant | Employees shall be able to submit a time-off request specifying date(s) and reason.
-Submit Emergency Request | Assistant | Employees shall be able to submit an emergency absence notification with urgency flagging.
-HR Review Requests | HR | HR personnel shall be able to view all pending time-off and emergency requests in a unified queue.
+Submit Emergency Request | Assistant | Employees shall be able to submit an emergency time-off request.
+HR Review Requests | HR | HR personnel shall be able to view all pending time-off and emergency requests.
 HR Approve / Reject Requests | HR | HR personnel shall be able to approve or reject individual time-off and emergency requests with optional notes.
 
 ## Notifications & Communication
@@ -50,7 +50,7 @@ Feature | Actor | Description
 -- | -- | --
 Alert HR of New Requests | System | The system shall automatically alert HR when a new time-off request or emergency is submitted by an employee.
 Employee Schedule Update Notification | System | Employees shall receive a notification when the published schedule is updated or a new schedule is published.
-HR Sends Schedule Change Notes | HR | HR shall be able to send notes or memos to employees regarding schedule changes.
+HR Sends Schedule Change Notes | HR | HR shall be able to send notes or memos to employees regarding schedule changes (time-ff requests approved/denied).
 Manager Reviews HR Notes | Manager | The scheduling manager shall be able to view notes sent by HR.
 
 ## Employee Management

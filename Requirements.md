@@ -16,7 +16,7 @@ The system encompasses the following capabilities:
 Role | Description
 -- | --
 Assistant | Dental assistant employees who view schedules and submit requests
-HR | Human Resources personnel who review, approve, or reject time-off requests and manage employees
+HR | Human Resources personnel who review, approve, or reject time-off requests
 Manager | Scheduling manager responsible for creating, editing, and publishing monthly schedules
 Admin | System administrator with full access
 

@@ -1,4 +1,4 @@
-## Use Case 6: HR Approves/Rejects Time-Off Requests
+## HR Approves/Rejects Time-Off Requests
 
 ___
 

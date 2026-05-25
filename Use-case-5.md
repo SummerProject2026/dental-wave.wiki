@@ -22,8 +22,8 @@ ___
     - Date submitted
  5. HR reviews the request information.
  6. HR may:
-    - Approve the request [Approve Request]
-    - Reject the request [Reject Request]
+    - Approve the request 
+    - Reject the request 
     - Leave the request pending
  7. The system saves any changes.
  8. HR remains on the Time-Off Requests page.

@@ -1,4 +1,4 @@
-## Use Case 7: HR Manages Employees
+## HR Manages Employees
 
 ### Preconditions
  - The user is logged in as HR.

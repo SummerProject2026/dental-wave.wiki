@@ -10,7 +10,6 @@ ___
 ### Main Flow
  1. HR navigates to the Time-Off Requests page.
  2. The system displays a list of submitted time-off requests.
-
     Each request on page shows:
     Employee name
     Request status
@@ -28,7 +27,6 @@ ___
     Approve the request [Approve Request]
     Reject the request [Reject Request]
     Leave the request pending
-
  7. The system saves any changes.
  8. HR remains on the Time-Off Requests page.
 

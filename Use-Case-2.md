@@ -14,8 +14,8 @@ The system informs the assistant that no published schedule is available for the
 
 ## Main flow
 * After successful login, the system redirects the assistant to the Personal Calendar view defaulting to the current month.
-* The system queries the database for all schedule assigned to the logged-in assistant for the current month. _[No Published Schedule for Selected Month_]
-* The system renders the monthly calendar grid with assigned dates highlighted. _[Assistant Has No Assigned Shifts]_
+* The system queries the database for all schedule assigned to the logged-in assistant for the current month. [[No Published Schedule for Selected Month]](#No-Published-Schedule-for-Selected-Month)
+* The system renders the monthly calendar grid with assigned dates highlighted. [[Assistant Has No Assigned Shifts]](#Assistant-Has-No-Assigned-Shifts)
 * The assistant clicks/taps on a specific date to view details such as shift time, location, and any schedule notes for each assigned day.
 * The assistant reviews their schedule for the month on the calendar view.
 

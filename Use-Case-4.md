@@ -15,8 +15,8 @@ HR sees the calendar grid with an informational message that no schedule or empl
 ## Main flow
 * After login, the system detects role = HR and redirects to the HR Dashboard.
 * The HR selects "Universal Calendar" from the dashboard navigation menu.
-* The system defaults to the current month view and queries the database for all employee schedules for that month. _[No Published Schedule Exists]_ _[Calendar Data Load Timeout]_
-* The system renders the Universal Calendar: each cell indicating employee name, shift details, request status for that day (if any), and HR notes. _[No Employees in the System]_
+* The system defaults to the current month view and queries the database for all employee schedules for that month. [[No Published Schedule Exists]](#No-Published-Schedule-Exists) [[Calendar Data Load Timeout]](#Calendar-Data-Load-Timeout)
+* The system renders the Universal Calendar: each cell indicating employee name, shift details, request status for that day (if any), and HR notes. [[No Employees in the System]](#No-Employees-in-the-System)
 * Navigates to the previous or next month using the calendar navigation controls.
 
 ## Sub flow

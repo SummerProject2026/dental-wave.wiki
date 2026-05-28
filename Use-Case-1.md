@@ -20,7 +20,7 @@ No session is created. The user remains on the login screen with an appropriate 
 * The user enters their password into the Password field.
 * The user clicks/taps the Login button to submit credentials.
 * The system validates that both fields are non-empty and meet minimum format requirements.
-* The system sends credentials to the authentication service; verifies username and password against the PostgreSQL database using secure hashed comparison. _[Incorrect Credentials]_
+* The system sends credentials to the authentication service; verifies username and password against the PostgreSQL database using secure hashed comparison. [_[Incorrect Credentials]_](#incorrect-credentials)
 * The system determines the user's assigned role (Assistant, HR, or Manager)
 * The system creates a secure session token and stores it for the session duration.
 * The system redirects the user to their role-specific home dashboard.

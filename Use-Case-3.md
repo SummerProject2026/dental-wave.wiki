@@ -18,11 +18,11 @@ No request is saved. The assistant sees a validation or system error message.
 * The assistant selects Request Type: "Time Off".
 * The assistant selects the Start Date and End Date for the requested time-off period.
 * The assistant enters a reason or note in the Reason field (optional but encouraged).
-* The assistant clicks/taps "Submit Request". _[Assistant Cancels the Form]_
+* The assistant clicks/taps "Submit Request". [[Assistant Cancels the Form]](#Assistant-Cancels-the-Form)
 * The system validates all required fields are complete and date range is valid. _[Invalid Date Range Entered]_
-* The system checks for duplicate: confirms no existing pending/approved request overlaps the selected dates for this assistant. _[Overlapping Request Already Exists]_
-* The system saves the request to the database with status = Pending, timestamp, and assistant ID. _[Submission Fails Due to Database Error]_
-* The system triggers a notification to HR indicating a new time-off request is awaiting review. _[Notification to HR Fails]_
+* The system checks for duplicate: confirms no existing pending/approved request overlaps the selected dates for this assistant. [[Overlapping Request Already Exists]](#Overlapping-Request-Already-Exists)
+* The system saves the request to the database with status = Pending, timestamp, and assistant ID. [[Submission Fails Due to Database Error]](#Submission-Fails-Due-to-Database-Error)
+* The system triggers a notification to HR indicating a new time-off request is awaiting review. [[Notification to HR Fails]](#Notification-to-HR-Fails)
 * The system updates the assistant's calendar view: requested dates are now marked with a Pending indicator.
 * The system displays confirmation to the assistant: "Your time-off request has been submitted and is pending HR review."
 

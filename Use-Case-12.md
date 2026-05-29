@@ -19,7 +19,9 @@ Failure
 * The system fails to deliver the notification to the employee.
 * The system logs the failed notification and alerts the manager.
 * The employee's schedule remains accessible through the calendar view regardless of notification status.
---
+
+---
+
 Main Flow
 
 1. The system generates a schedule notification for the employee following a calendar publish or a post-publish edit by the manager.

@@ -22,7 +22,7 @@ Failure
 * The system informs the manager that the calendar could not be published.
 * The calendar status remains unchanged.
 
---
+---
 
 Main Flow
 
